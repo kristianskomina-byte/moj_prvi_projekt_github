@@ -7,3 +7,6 @@ Ta repozitorij sem ustvaril z namenom učenja osnov dela z GitHubom, urejanja da
 * Ustvarjanje in nastavljanje javnih repozitorijev na GitHubu
 * Oblikovanje besedila z uporabo Markdown oznak (naslovi, seznami, emojiji)
 * Shranjevanje in sledenje zgodovini sprememb z opisnimi commiti
+
+## ⚡ Zabavno dejstvo o meni
+Bencham 100(skori) in sm iz Metropole. 🏋️🦾
